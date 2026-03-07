@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+   <form>
+        <div class="title">Signe Up</div>
+          
+        <div class="input">
+            <label for="firstName">First Name</label>
+            <input type="text" id="firstName">
+        </div>
+        <div class="input">
+            <label for="lastName">Last Name</label>
+            <input type="text"  id="lastName">
+        </div>
+        <div class="input">
+            <label for="dateOfBirth">Date Of Birth</label>
+            <input type="text"  id="dateOfBirth">
+        </div>
+        <div class="input">
+            <label for="email">Email</label>
+            <input type="email" id="email">
+        </div>
+        <div class="input">
+            <label for="emailCheck">Re-enter your email </label>
+            <input type="email"  id="emailCheck">
+        </div>
+        <div class="input">
+            <label for="passWord">Password</label>
+            <input type="password"  id="passWord">
+        </div>
+        <div class="conditions">
+            <p>By selecting Agree and continue below, I agree to BooknWork’s <a href="#">Terms of Service, Payments Terms of Service, Privacy Policy</a>, and <a href="#"> Nondiscrimination Policy</a>.</p>
+        </div>
+        <div class="buttons">
+            <button>Cancel</button>
+            <button onclick="getFirstName ();getLastName();getDate(); getEmail ();getEmailCheck();getPassword()">Agree and continue</button>
+        </div>
+    </form>
+ 
+  <script src="login.js"></script>
+</body>
+</html>
