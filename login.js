@@ -22,3 +22,13 @@ function getDate(){
     let birthData = document.getElementById("dateOfBirth").value
     console.log(birthData)
 }
+function celearForm () {
+    
+    document.getElementById("firstName").value=''
+    document.getElementById("lastName").value=''
+     document.getElementById("email").value=''
+     document.getElementById("emailCheck").value=''
+      document.getElementById("passWord").value=''
+       document.getElementById("dateOfBirth").value=''
+      
+}
