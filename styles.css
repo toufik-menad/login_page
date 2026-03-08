@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body.signup {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+/* Container */
+
+.signup__container {
+    background: #F4F4F4;
+    padding: 40px 50px;
+    border-radius: 6px;
+}
+
+/* Title */
+
+.signup__title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+/* Form */
+
+.signup__form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Field */
+
+.signup__field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.signup__label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.signup__input {
+    height: 42px;
+    padding: 8px 12px;
+
+    border: 1px solid #ccc;
+    border-radius: 8px;
+
+    font-size: 14px;
+}
+
+.signup__input:focus {
+    outline: none;
+    border-color: #3b5bdb;
+}
+
+/* Terms */
+
+.signup__terms {
+    font-size: 12px;
+    color: #666;
+    margin-top: 10px;
+    line-height: 1.5;
+}
+
+.signup__link {
+    color: #3b5bdb;
+    text-decoration: none;
+}
+
+.signup__link:hover {
+    text-decoration: underline;
+}
+
+/* Buttons */
+
+.signup__actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+
+.signup__button {
+    border: none;
+    padding: 12px 24px;
+    border-radius: 25px;
+
+    font-size: 14px;
+    cursor: pointer;
+    min-width: 160px;
+}
+
+/* Cancel button */
+
+.signup__button--cancel {
+    background: #293FA3;
+    color: white;
+}
+
+/* Primary button */
+
+.signup__button--primary {
+    background: #293FA3;
+    color: white;
+}
+
+.signup__button:hover {
+    opacity: 0.9;
+}
